@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Samir Saeed — Data Analyst</title>
+  <meta
+    name="description"
+    content="Portfolio of Mohamed Samir Saeed, Data Analyst based in Cairo, Egypt. Transforming raw data into clear insights, interactive Power BI dashboards, and actionable business decisions."
+  />
+  <meta name="author" content="Mohamed Samir Saeed" />
+  <meta name="theme-color" content="#071122" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Mohamed Samir Saeed — Data Analyst" />
+  <meta
+    property="og:description"
+    content="I turn raw data into clear insights and interactive dashboards. Data Analyst portfolio featuring SQL, Python, and Power BI workflows."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Typography: Inter & Poppins (English) + IBM Plex Sans Arabic (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- =========================================================
+       NAVIGATION HEADER
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Mohamed Samir Saeed — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="12" width="4" height="9" rx="1" fill="currentColor" opacity="0.55" />
+            <rect x="10" y="7" width="4" height="14" rx="1" fill="currentColor" opacity="0.8" />
+            <rect x="17" y="3" width="4" height="18" rx="1" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">Mohamed Samir</span>
+          <span class="brand-role" data-i18n="brand.role">Data Analyst</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation" data-i18n-aria="nav.aria">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#workflow" class="nav-link" data-section="workflow" data-i18n="nav.workflow">Workflow</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#services" class="nav-link" data-section="services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="lang-toggle"
+          class="control-btn lang-btn"
+          aria-label="Switch language to Arabic"
+          title="Switch Language"
+        >
+          <span class="lang-code" id="lang-label">AR</span>
+        </button>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="control-btn icon-btn"
+          aria-label="Switch to Light Mode"
+          aria-pressed="false"
+          title="Toggle Dark / Light Mode"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="control-btn icon-btn mobile-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav aria-label="Mobile Navigation" data-i18n-aria="nav.mobileAria">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link active" data-section="home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about" data-i18n="nav.about">About</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#workflow" class="mobile-nav-link" data-section="workflow" data-i18n="nav.workflow">Workflow</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#experience" class="mobile-nav-link" data-section="experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#services" class="mobile-nav-link" data-section="services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero-section">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Open to Work · Cairo, Egypt</span>
+          </div>
+
+          <h1 class="hero-name" data-i18n="hero.name">Mohamed Samir Saeed</h1>
+          <p class="hero-title" data-i18n="hero.title">Data Analyst</p>
+
+          <p class="hero-tagline" data-i18n="hero.tagline">
+            "I turn raw data into clear insights and interactive dashboards."
+          </p>
+
+          <p class="hero-description" data-i18n="hero.intro">
+            Transforming raw data into meaningful insights, interactive dashboards, and actionable business recommendations. My focus is connecting technical analysis with real business impact so teams can understand performance, solve problems, and make informed decisions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">View Projects</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Contact Me</a>
+          </div>
+
+          <dl class="hero-meta-strip">
+            <div class="hero-meta-item">
+              <dt data-i18n="hero.metaStackLabel">Core Stack</dt>
+              <dd data-i18n="hero.metaStackVal">SQL · Python · Power BI</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt data-i18n="hero.metaEduLabel">Education</dt>
+              <dd data-i18n="hero.metaEduVal">Zagazig University · Class of 2027</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt data-i18n="hero.metaModeLabel">Work Modes</dt>
+              <dd data-i18n="hero.metaModeVal">On-site · Remote · Hybrid</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Subtle Analytical Architecture Motif (No fake KPI metrics) -->
+        <aside class="hero-visual" aria-label="Analytical Process Blueprint" data-i18n-aria="hero.visualAria">
+          <div class="blueprint-card">
+            <div class="blueprint-header">
+              <div class="blueprint-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="blueprint-label" data-i18n="hero.visualTitle">ANALYTICAL DECISION MODEL</span>
+              <span class="blueprint-tag" data-i18n="hero.visualMode">SQL · PY · BI</span>
+            </div>
+
+            <!-- Layer 1: Raw Table Inspection -->
+            <div class="blueprint-panel">
+              <div class="panel-head">
+                <span class="panel-step">01</span>
+                <span class="panel-title" data-i18n="hero.layer1Title">Structured Query &amp; Cleaning</span>
+                <span class="panel-badge" data-i18n="hero.layer1Tag">Data Prep</span>
+              </div>
+              <div class="mini-table" dir="ltr" aria-hidden="true">
+                <div class="mini-row mini-row-head">
+                  <span>dimension</span>
+                  <span>record_state</span>
+                  <span>signal</span>
+                </div>
+                <div class="mini-row">
+                  <span class="mono-cell">table_schema</span>
+                  <span class="pill-cell">validated</span>
+                  <span class="bar-cell"><i style="width: 78%"></i></span>
+                </div>
+                <div class="mini-row">
+                  <span class="mono-cell">null_handling</span>
+                  <span class="pill-cell">resolved</span>
+                  <span class="bar-cell"><i style="width: 92%"></i></span>
+                </div>
+                <div class="mini-row">
+                  <span class="mono-cell">data_model</span>
+                  <span class="pill-cell">normalized</span>
+                  <span class="bar-cell"><i style="width: 85%"></i></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Layer 2: Analytical Pattern Canvas -->
+            <div class="blueprint-panel">
+              <div class="panel-head">
+                <span class="panel-step">02</span>
+                <span class="panel-title" data-i18n="hero.layer2Title">Exploratory Trend &amp; Variance View</span>
+                <span class="panel-badge" data-i18n="hero.layer2Tag">Analysis</span>
+              </div>
+              <div class="chart-sketch" aria-hidden="true">
+                <svg viewBox="0 0 320 96" class="sketch-svg" preserveAspectRatio="none">
+                  <g class="sketch-grid" stroke="currentColor" stroke-width="1" opacity="0.14">
+                    <line x1="0" y1="24" x2="320" y2="24" />
+                    <line x1="0" y1="48" x2="320" y2="48" />
+                    <line x1="0" y1="72" x2="320" y2="72" />
+                  </g>
+                  <g class="sketch-bars" fill="currentColor" opacity="0.22">
+                    <rect x="14" y="54" width="22" height="36" rx="2" />
+                    <rect x="54" y="42" width="22" height="48" rx="2" />
+                    <rect x="94" y="48" width="22" height="42" rx="2" />
+                    <rect x="134" y="30" width="22" height="60" rx="2" />
+                    <rect x="174" y="36" width="22" height="54" rx="2" />
+                    <rect x="214" y="20" width="22" height="70" rx="2" />
+                    <rect x="254" y="26" width="22" height="64" rx="2" />
+                    <rect x="294" y="14" width="18" height="76" rx="2" />
+                  </g>
+                  <polyline
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    points="25,52 65,38 105,45 145,28 185,33 225,18 265,22 303,12"
+                  />
+                  <circle cx="225" cy="18" r="4" fill="currentColor" />
+                  <circle cx="303" cy="12" r="4" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Layer 3: Business Decision Output -->
+            <div class="blueprint-footer">
+              <div class="decision-item">
+                <span class="decision-label" data-i18n="hero.layer3Label">Primary Output</span>
+                <strong class="decision-value" data-i18n="hero.layer3Value">Insights → Decisions → Action</strong>
+              </div>
+              <span class="decision-chip" data-i18n="hero.layer3Chip">Decision-First</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION
+         ========================================================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="about.eyebrow">01 / PROFILE</span>
+          <h2 class="section-title" data-i18n="about.title">About Me</h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">
+            Bridging structured technical analysis with practical business understanding.
+          </p>
+        </header>
+
+        <div class="about-grid">
+          <!-- Professional Photo Placeholder Column -->
+          <div class="about-media reveal">
+            <figure class="photo-placeholder-card">
+              <div class="photo-frame">
+                <img src="images/profile.jpg" alt="Mohamed Samir Saeed — Data Analyst" class="profile-photo" />
+              </div>
+              <figcaption class="photo-caption">
+                <div>
+                  <strong data-i18n="about.cardName">Mohamed Samir Saeed</strong>
+                  <span data-i18n="about.cardMeta">Cairo, Egypt · Data Analytics</span>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Narrative & Facts Column -->
+          <div class="about-body reveal">
+            <div class="about-text">
+              <p data-i18n="about.p1">
+                I am a passionate Data Analyst who enjoys exploring complex datasets, discovering valuable patterns, and simplifying information into clear, meaningful insights. Rather than stopping at building charts or dashboards, my goal is to produce analysis that helps businesses understand their performance, identify opportunities, solve problems, and make confident decisions.
+              </p>
+              <p data-i18n="about.p2">
+                Currently a third-year student at the Faculty of Computers and Information, Zagazig University (expected graduation in 2027), I also completed Data Analysis training at the National Telecommunication Institute (NTI). I focus on the complete analytical lifecycle — from initial data exploration and cleaning to structured reporting and actionable recommendations.
+              </p>
+              <p data-i18n="about.p3">
+                I work effectively both independently and within collaborative teams, remain composed under pressure, and continuously sharpen my technical and analytical foundations to deliver work grounded in clarity and precision.
+              </p>
+            </div>
+
+            <blockquote class="philosophy-quote">
+              <span class="quote-label" data-i18n="about.quoteLabel">Professional Philosophy</span>
+              <p data-i18n="about.quoteText">
+                "I don't just visualize data; I turn insights into actions that drive real change."
+              </p>
+            </blockquote>
+
+            <div class="about-facts-grid">
+              <div class="fact-box">
+                <span class="fact-label" data-i18n="about.fact1Label">Academic Background</span>
+                <strong class="fact-value" data-i18n="about.fact1Val">Computers &amp; Information, Zagazig University</strong>
+              </div>
+              <div class="fact-box">
+                <span class="fact-label" data-i18n="about.fact2Label">Academic Level</span>
+                <strong class="fact-value" data-i18n="about.fact2Val">Third Year · Expected Graduation 2027</strong>
+              </div>
+              <div class="fact-box">
+                <span class="fact-label" data-i18n="about.fact3Label">Training</span>
+                <strong class="fact-value" data-i18n="about.fact3Val">Data Analysis — National Telecommunication Institute (NTI)</strong>
+              </div>
+              <div class="fact-box">
+                <span class="fact-label" data-i18n="about.fact4Label">Working Style</span>
+                <strong class="fact-value" data-i18n="about.fact4Val">Independent, Collaborative &amp; Composed Under Pressure</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS SECTION (TECHNICAL + SOFT SKILLS)
+         ========================================================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">02 / CAPABILITIES</span>
+          <h2 class="section-title" data-i18n="skills.title">Technical &amp; Analytical Skills</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">
+            Three core analytical technologies paired with structured problem-solving and communication strengths.
+          </p>
+        </header>
+
+        <!-- Core Technical Stack (Equal prominence, no fake percentages) -->
+        <div class="skills-grid">
+          <!-- SQL -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                  <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+                  <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title" data-i18n="skills.sqlTitle">SQL</h3>
+                <span class="skill-category" data-i18n="skills.sqlSub">Querying &amp; Relational Data</span>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li data-i18n="skills.sql1">SELECT Statements</li>
+              <li data-i18n="skills.sql2">JOIN Operations</li>
+              <li data-i18n="skills.sql3">GROUP BY</li>
+              <li data-i18n="skills.sql4">Subqueries</li>
+              <li data-i18n="skills.sql5">Data Cleaning</li>
+            </ul>
+          </article>
+
+          <!-- Python -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                  <line x1="14" y1="4" x2="10" y2="20"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title" data-i18n="skills.pyTitle">Python</h3>
+                <span class="skill-category" data-i18n="skills.pySub">Data Manipulation &amp; Analysis</span>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li data-i18n="skills.py1">Python Basics</li>
+              <li data-i18n="skills.py2">Pandas</li>
+              <li data-i18n="skills.py3">NumPy</li>
+              <li data-i18n="skills.py4">Data Cleaning</li>
+              <li data-i18n="skills.py5">Data Analysis</li>
+            </ul>
+          </article>
+
+          <!-- Power BI -->
+          <article class="skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="13" width="4" height="8" rx="1"></rect>
+                  <rect x="10" y="8" width="4" height="13" rx="1"></rect>
+                  <rect x="17" y="3" width="4" height="18" rx="1"></rect>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title" data-i18n="skills.biTitle">Power BI</h3>
+                <span class="skill-category" data-i18n="skills.biSub">Modeling, DAX &amp; Dashboards</span>
+              </div>
+            </div>
+            <ul class="skill-tags">
+              <li data-i18n="skills.bi1">Dashboard Development</li>
+              <li data-i18n="skills.bi2">KPI Tracking</li>
+              <li data-i18n="skills.bi3">Data Modeling</li>
+              <li data-i18n="skills.bi4">Power Query</li>
+              <li data-i18n="skills.bi5">DAX Measures</li>
+              <li data-i18n="skills.bi6">Interactive Dashboards</li>
+              <li data-i18n="skills.bi7">Data Visualization</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Soft Skills Block -->
+        <div class="soft-skills-panel reveal">
+          <div class="soft-skills-head">
+            <h3 data-i18n="skills.softTitle">Professional &amp; Analytical Soft Skills</h3>
+            <p data-i18n="skills.softDesc">
+              Core cognitive and collaborative habits supporting accurate analysis and clear communication.
+            </p>
+          </div>
+          <ul class="soft-skills-list">
+            <li data-i18n="skills.soft1">Analytical Thinking</li>
+            <li data-i18n="skills.soft2">Problem Solving</li>
+            <li data-i18n="skills.soft3">Critical Thinking</li>
+            <li data-i18n="skills.soft4">Attention to Detail</li>
+            <li data-i18n="skills.soft5">Communication</li>
+            <li data-i18n="skills.soft6">Teamwork</li>
+            <li data-i18n="skills.soft7">Time Management</li>
+            <li data-i18n="skills.soft8">Passion for Learning</li>
+            <li data-i18n="skills.soft9">Simplifying Complex Information</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DATA ANALYSIS WORKFLOW SECTION
+         ========================================================= -->
+    <section id="workflow" class="section workflow-section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="workflow.eyebrow">03 / METHODOLOGY</span>
+          <h2 class="section-title" data-i18n="workflow.title">Data Analysis Workflow</h2>
+          <p class="section-subtitle" data-i18n="workflow.subtitle">
+            A structured six-stage process ensuring every dataset moves reliably from raw tables to actionable business recommendations.
+          </p>
+        </header>
+
+        <ol class="workflow-pipeline" aria-label="Six-stage Data Analysis Workflow">
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">01</span>
+              <span class="step-connector" aria-hidden="true"></span>
+            </div>
+            <div class="step-card">
+              <span class="step-phase" data-i18n="workflow.s1Phase">Understand</span>
+              <h3 class="step-title" data-i18n="workflow.s1Title">Data Exploration</h3>
+              <p class="step-desc" data-i18n="workflow.s1Desc">
+                Examining tables, columns, and dataset structures to understand the available information.
+              </p>
+            </div>
+          </li>
+
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">02</span>
+              <span class="step-connector" aria-hidden="true"></span>
+            </div>
+            <div class="step-card">
+              <span class="step-phase" data-i18n="workflow.s2Phase">Prepare</span>
+              <h3 class="step-title" data-i18n="workflow.s2Title">Data Cleaning</h3>
+              <p class="step-desc" data-i18n="workflow.s2Desc">
+                Identifying and handling data quality issues to prepare reliable datasets.
+              </p>
+            </div>
+          </li>
+
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">03</span>
+              <span class="step-connector" aria-hidden="true"></span>
+            </div>
+            <div class="step-card">
+              <span class="step-phase" data-i18n="workflow.s3Phase">Investigate</span>
+              <h3 class="step-title" data-i18n="workflow.s3Title">Data Analysis</h3>
+              <p class="step-desc" data-i18n="workflow.s3Desc">
+                Exploring patterns, relationships, trends, and meaningful business insights.
+              </p>
+            </div>
+          </li>
+
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">04</span>
+              <span class="step-connector" aria-hidden="true"></span>
+            </div>
+            <div class="step-card">
+              <span class="step-phase" data-i18n="workflow.s4Phase">Communicate</span>
+              <h3 class="step-title" data-i18n="workflow.s4Title">Data Visualization</h3>
+              <p class="step-desc" data-i18n="workflow.s4Desc">
+                Transforming analytical findings into clear and interactive dashboards.
+              </p>
+            </div>
+          </li>
+
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">05</span>
+              <span class="step-connector" aria-hidden="true"></span>
+            </div>
+            <div class="step-card">
+              <span class="step-phase" data-i18n="workflow.s5Phase">Document</span>
+              <h3 class="step-title" data-i18n="workflow.s5Title">Reporting</h3>
+              <p class="step-desc" data-i18n="workflow.s5Desc">
+                Documenting findings and presenting results through structured reports.
+              </p>
+            </div>
+          </li>
+
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">06</span>
+            </div>
+            <div class="step-card step-card-final">
+              <span class="step-phase" data-i18n="workflow.s6Phase">Decide</span>
+              <h3 class="step-title" data-i18n="workflow.s6Title">Actionable Recommendations</h3>
+              <p class="step-desc" data-i18n="workflow.s6Desc">
+                Turning insights into actionable recommendations that can support better decisions and real business improvements.
+              </p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="workflow-summary-bar reveal">
+          <span class="summary-pill" data-i18n="workflow.summaryBadge">End-to-End Perspective</span>
+          <p data-i18n="workflow.summaryText">
+            Visualization is one stage of the workflow — real analytical value happens when structured evidence guides clear business action.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION
+         ========================================================= -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="projects.eyebrow">04 / CASE STUDIES</span>
+          <h2 class="section-title" data-i18n="projects.title">Projects</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">
+            Confirmed work alongside clearly labeled templates reserved for upcoming data analysis case studies.
+          </p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Confirmed Project 01: Sales Analysis -->
+          <article class="project-card project-confirmed reveal">
+            <div class="project-media" aria-label="Dashboard screenshot placeholder for Sales Analysis" data-i18n-aria="projects.p1MediaAria">
+              <div class="media-placeholder">
+                <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <path d="M7 15v-3M12 15V9M17 15v-5"></path>
+                </svg>
+                <span class="media-placeholder-title" data-i18n="projects.screenshotPlaceholder">Dashboard Screenshot Placeholder</span>
+                <span class="media-placeholder-sub" data-i18n="projects.p1ScreenshotNote">Add actual dashboard preview when finalized</span>
+              </div>
+              <span class="project-badge badge-confirmed" data-i18n="projects.p1Status">Confirmed Project</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-line">
+                <span class="project-index">01</span>
+                <span class="project-type" data-i18n="projects.p1Type">Sales Data Analysis</span>
+              </div>
+              <h3 class="project-title" data-i18n="projects.p1Title">Sales Analysis</h3>
+              <p class="project-desc" data-i18n="projects.p1Desc">
+                A practical data analysis project focused on exploring and analyzing sales data to understand business performance and extract useful insights.
+              </p>
+
+              <dl class="project-specs">
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelDataset">Dataset</dt>
+                  <dd data-i18n="projects.p1Dataset">Real-world dataset (exact scope &amp; size to be documented)</dd>
+                </div>
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelProblem">Business Problem</dt>
+                  <dd class="placeholder-text" data-i18n="projects.p1Problem">[Placeholder: Specific business objective to be added]</dd>
+                </div>
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelTools">Tools &amp; Tech</dt>
+                  <dd class="placeholder-text" data-i18n="projects.p1Tools">[Placeholder: Confirmed tools &amp; technologies to be listed]</dd>
+                </div>
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelProcess">Analysis Process</dt>
+                  <dd class="placeholder-text" data-i18n="projects.p1Process">[Placeholder: Analytical workflow &amp; steps to be documented]</dd>
+                </div>
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelInsights">Key Insights</dt>
+                  <dd class="placeholder-text" data-i18n="projects.p1Insights">[Placeholder: Verified analytical findings to be documented]</dd>
+                </div>
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelRecs">Recommendations</dt>
+                  <dd class="placeholder-text" data-i18n="projects.p1Recs">[Placeholder: Actionable recommendations to be added]</dd>
+                </div>
+              </dl>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-project-modal" data-project="sales">
+                  <span data-i18n="projects.btnDetails">Project Details</span>
+                </button>
+                <span class="repo-placeholder" title="GitHub account not created yet" data-i18n="projects.repoPending">
+                  GitHub Repo: Placeholder
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Placeholder Card 02 -->
+          <article class="project-card project-placeholder reveal">
+            <div class="project-media">
+              <div class="media-placeholder media-placeholder-muted">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2" stroke-dasharray="3 3"></rect>
+                  <line x1="12" y1="8" x2="12" y2="16"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+                <span class="media-placeholder-title" data-i18n="projects.futureVisual">Screenshot Placeholder</span>
+              </div>
+              <span class="project-badge badge-placeholder" data-i18n="projects.placeholderBadge">Placeholder Slot</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-line">
+                <span class="project-index">02</span>
+                <span class="project-type" data-i18n="projects.futureType">Future Case Study</span>
+              </div>
+              <h3 class="project-title placeholder-heading" data-i18n="projects.p2Title">[Project Title Placeholder]</h3>
+              <p class="project-desc placeholder-text" data-i18n="projects.p2Desc">
+                [Project Description Placeholder — Reserved for a future data analysis project, including business context and analytical objectives.]
+              </p>
+
+              <dl class="project-specs">
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelTools">Tools Used</dt>
+                  <dd class="placeholder-text" data-i18n="projects.phTools">[Tools Used Placeholder]</dd>
+                </div>
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelInsights">Key Findings</dt>
+                  <dd class="placeholder-text" data-i18n="projects.phFindings">[Key Findings Placeholder]</dd>
+                </div>
+              </dl>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm open-project-modal" data-project="placeholder-2">
+                  <span data-i18n="projects.btnTemplate">View Template</span>
+                </button>
+                <span class="repo-placeholder" data-i18n="projects.phRepo">[GitHub Repository Placeholder]</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Placeholder Card 03 -->
+          <article class="project-card project-placeholder reveal">
+            <div class="project-media">
+              <div class="media-placeholder media-placeholder-muted">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2" stroke-dasharray="3 3"></rect>
+                  <line x1="12" y1="8" x2="12" y2="16"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+                <span class="media-placeholder-title" data-i18n="projects.futureVisual">Screenshot Placeholder</span>
+              </div>
+              <span class="project-badge badge-placeholder" data-i18n="projects.placeholderBadge">Placeholder Slot</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-line">
+                <span class="project-index">03</span>
+                <span class="project-type" data-i18n="projects.futureType">Future Case Study</span>
+              </div>
+              <h3 class="project-title placeholder-heading" data-i18n="projects.p3Title">[Project Title Placeholder]</h3>
+              <p class="project-desc placeholder-text" data-i18n="projects.p3Desc">
+                [Project Description Placeholder — Reserved for an upcoming SQL, Python, or Power BI case study once completed and verified.]
+              </p>
+
+              <dl class="project-specs">
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelTools">Tools Used</dt>
+                  <dd class="placeholder-text" data-i18n="projects.phTools">[Tools Used Placeholder]</dd>
+                </div>
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelInsights">Key Findings</dt>
+                  <dd class="placeholder-text" data-i18n="projects.phFindings">[Key Findings Placeholder]</dd>
+                </div>
+              </dl>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm open-project-modal" data-project="placeholder-3">
+                  <span data-i18n="projects.btnTemplate">View Template</span>
+                </button>
+                <span class="repo-placeholder" data-i18n="projects.phRepo">[GitHub Repository Placeholder]</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Placeholder Card 04 -->
+          <article class="project-card project-placeholder reveal">
+            <div class="project-media">
+              <div class="media-placeholder media-placeholder-muted">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2" stroke-dasharray="3 3"></rect>
+                  <line x1="12" y1="8" x2="12" y2="16"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+                <span class="media-placeholder-title" data-i18n="projects.futureVisual">Screenshot Placeholder</span>
+              </div>
+              <span class="project-badge badge-placeholder" data-i18n="projects.placeholderBadge">Placeholder Slot</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-line">
+                <span class="project-index">04</span>
+                <span class="project-type" data-i18n="projects.futureType">Future Case Study</span>
+              </div>
+              <h3 class="project-title placeholder-heading" data-i18n="projects.p4Title">[Project Title Placeholder]</h3>
+              <p class="project-desc placeholder-text" data-i18n="projects.p4Desc">
+                [Project Description Placeholder — Ready for additional analytical projects, interactive dashboards, and decision-focused reports.]
+              </p>
+
+              <dl class="project-specs">
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelTools">Tools Used</dt>
+                  <dd class="placeholder-text" data-i18n="projects.phTools">[Tools Used Placeholder]</dd>
+                </div>
+                <div class="spec-row">
+                  <dt data-i18n="projects.labelInsights">Key Findings</dt>
+                  <dd class="placeholder-text" data-i18n="projects.phFindings">[Key Findings Placeholder]</dd>
+                </div>
+              </dl>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm open-project-modal" data-project="placeholder-4">
+                  <span data-i18n="projects.btnTemplate">View Template</span>
+                </button>
+                <span class="repo-placeholder" data-i18n="projects.phRepo">[GitHub Repository Placeholder]</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EXPERIENCE & EDUCATION SECTION
+         ========================================================= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="exp.eyebrow">05 / BACKGROUND</span>
+          <h2 class="section-title" data-i18n="exp.title">Training &amp; Academic Education</h2>
+          <p class="section-subtitle" data-i18n="exp.subtitle">
+            Verified practical training and academic progression in data analytics and computing.
+          </p>
+        </header>
+
+        <div class="timeline" aria-label="Training and Education Timeline">
+          <!-- Training: NTI -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-type" data-i18n="exp.ntiType">Practical Training</span>
+                <span class="timeline-status status-done" data-i18n="exp.ntiStatus">Completed</span>
+              </div>
+              <h3 class="timeline-title" data-i18n="exp.ntiTitle">Data Analysis Training — NTI</h3>
+              <p class="timeline-org" data-i18n="exp.ntiOrg">National Telecommunication Institute (NTI)</p>
+              <p class="timeline-desc" data-i18n="exp.ntiDesc">
+                Completed Data Analysis training focused on developing foundational analytical skills and practical knowledge.
+              </p>
+              <div class="timeline-meta">
+                <span class="meta-chip" data-i18n="exp.ntiCert">Certificate: Not received yet</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Academic Education: Zagazig University -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-type" data-i18n="exp.uniType">Academic Education</span>
+                <span class="timeline-status status-active" data-i18n="exp.uniStatus">Expected Graduation: 2027</span>
+              </div>
+              <h3 class="timeline-title" data-i18n="exp.uniTitle">Faculty of Computers and Information</h3>
+              <p class="timeline-org" data-i18n="exp.uniOrg">Zagazig University</p>
+              <p class="timeline-desc" data-i18n="exp.uniDesc">
+                Pursuing undergraduate studies in Computers and Information with a focused career orientation toward Data Analytics and decision-oriented problem solving.
+              </p>
+              <div class="timeline-meta">
+                <span class="meta-chip" data-i18n="exp.uniLevel">Current Level: Third Year</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROFESSIONAL SERVICES SECTION
+         ========================================================= -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="services.eyebrow">06 / WHAT I OFFER</span>
+          <h2 class="section-title" data-i18n="services.title">Professional Services</h2>
+          <p class="section-subtitle" data-i18n="services.subtitle">
+            Focused data analytics capabilities aligned with data quality, insight discovery, and interactive reporting.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-num">01</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title" data-i18n="services.s1Title">Data Cleaning</h3>
+            <p class="service-desc" data-i18n="services.s1Desc">
+              Preparing datasets by identifying inconsistencies, handling missing values, and improving data quality.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-num">02</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  <path d="M8 11h6M11 8v6"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title" data-i18n="services.s2Title">Data Analysis</h3>
+            <p class="service-desc" data-i18n="services.s2Desc">
+              Exploring datasets to identify patterns, trends, and meaningful insights.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-num">03</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title" data-i18n="services.s3Title">Interactive Dashboard Development</h3>
+            <p class="service-desc" data-i18n="services.s3Desc">
+              Building interactive Power BI dashboards that communicate important metrics and business performance.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-head">
+              <span class="service-num">04</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title" data-i18n="services.s4Title">Reporting &amp; Business Insights</h3>
+            <p class="service-desc" data-i18n="services.s4Desc">
+              Preparing structured reports and actionable recommendations to support informed business decisions.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CAREER OBJECTIVE SECTION
+         ========================================================= -->
+    <section id="objective" class="section objective-section">
+      <div class="container">
+        <div class="objective-panel reveal">
+          <span class="section-eyebrow" data-i18n="objective.eyebrow">07 / VISION &amp; DIRECTION</span>
+          <h2 class="objective-heading" data-i18n="objective.title">Career Objective</h2>
+          <p class="objective-statement" data-i18n="objective.statement">
+            My long-term ambition is to build a successful career in Data Analytics, continuously develop my technical and analytical capabilities, and earn an important position within a leading company. I aim to contribute to meaningful business decisions by transforming complex data into clear insights and practical solutions that create measurable value.
+          </p>
+          <p class="objective-mantra" data-i18n="objective.mantra">
+            "I don't just create dashboards or analyze numbers. I transform data into insights that help people understand, decide, and take action."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LANGUAGES & AVAILABILITY SECTION
+         ========================================================= -->
+    <section id="availability" class="section section-alt">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="avail.eyebrow">08 / READINESS</span>
+          <h2 class="section-title" data-i18n="avail.title">Languages &amp; Availability</h2>
+        </header>
+
+        <div class="avail-grid">
+          <!-- Languages Panel -->
+          <div class="avail-card reveal">
+            <h3 class="avail-card-title" data-i18n="avail.langTitle">Languages</h3>
+            <div class="language-list">
+              <div class="language-row">
+                <div>
+                  <strong class="lang-name" data-i18n="avail.arName">Arabic</strong>
+                  <span class="lang-context" data-i18n="avail.arContext">Primary language for communication &amp; reporting</span>
+                </div>
+                <span class="level-badge level-native" data-i18n="avail.arLevel">Native</span>
+              </div>
+              <div class="language-row">
+                <div>
+                  <strong class="lang-name" data-i18n="avail.enName">English</strong>
+                  <span class="lang-context" data-i18n="avail.enContext">Technical documentation, analysis &amp; dashboards</span>
+                </div>
+                <span class="level-badge" data-i18n="avail.enLevel">Intermediate</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Availability Panel -->
+          <div class="avail-card reveal">
+            <div class="avail-header-row">
+              <h3 class="avail-card-title" data-i18n="avail.workTitle">Work Availability</h3>
+              <span class="open-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="avail.openBadge">Open to Work</span>
+              </span>
+            </div>
+
+            <div class="pref-group">
+              <span class="pref-label" data-i18n="avail.modesLabel">Work Preferences</span>
+              <ul class="pref-pills">
+                <li data-i18n="avail.modeOnsite">On-site</li>
+                <li data-i18n="avail.modeRemote">Remote</li>
+                <li data-i18n="avail.modeHybrid">Hybrid</li>
+              </ul>
+            </div>
+
+            <div class="pref-group">
+              <span class="pref-label" data-i18n="avail.scopeLabel">Geographic Scope</span>
+              <p class="pref-note" data-i18n="avail.scopeVal">
+                Based in Cairo, Egypt — Open to local roles and international career opportunities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION & SOCIAL PLACEHOLDERS
+         ========================================================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">09 / GET IN TOUCH</span>
+          <h2 class="section-title" data-i18n="contact.title">Contact</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">
+            Available for Data Analyst opportunities, collaborative projects, and professional inquiries.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <!-- Contact Info & Social Placeholders -->
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <span class="contact-card-label" data-i18n="contact.directLabel">Direct Email</span>
+              <div class="email-row">
+                <a href="mailto:mohamedsamirq163@gmail.com" class="email-link" dir="ltr">
+                  mohamedsamirq163@gmail.com
+                </a>
+                <button
+                  type="button"
+                  id="copy-email-btn"
+                  class="copy-btn"
+                  data-email="mohamedsamirq163@gmail.com"
+                  aria-label="Copy email address"
+                >
+                  <span data-i18n="contact.copyBtn">Copy</span>
+                </button>
+              </div>
+              <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+
+              <div class="contact-meta-list">
+                <div class="contact-meta-item">
+                  <span data-i18n="contact.locLabel">Location</span>
+                  <strong data-i18n="contact.locVal">Cairo, Egypt</strong>
+                </div>
+                <div class="contact-meta-item">
+                  <span data-i18n="contact.availLabel">Availability</span>
+                  <strong data-i18n="contact.availVal">Open to Work (On-site / Remote / Hybrid / International)</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links (Honest Placeholders — No Invented URLs) -->
+            <div class="social-panel">
+              <h3 class="social-heading" data-i18n="contact.socialTitle">Social Profiles</h3>
+              <p class="social-note" data-i18n="contact.socialNote">
+                Unavailable links are marked honestly below until final profile URLs are added.
+              </p>
+              <ul class="social-list">
+                <li class="social-item social-pending">
+                  <div class="social-name-group">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    <span>LinkedIn</span>
+                  </div>
+                  <span class="social-status" data-i18n="contact.socialLinkedin">Existing account — URL to be provided</span>
+                </li>
+
+                <li class="social-item social-unavailable">
+                  <div class="social-name-group">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                    <span>GitHub</span>
+                  </div>
+                  <span class="social-status" data-i18n="contact.socialGithub">Account not created yet</span>
+                </li>
+
+                <li class="social-item social-unavailable">
+                  <div class="social-name-group">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                      <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                    </svg>
+                    <span>YouTube</span>
+                  </div>
+                  <span class="social-status" data-i18n="contact.socialYoutube">URL not provided</span>
+                </li>
+
+                <li class="social-item social-unavailable">
+                  <div class="social-name-group">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                    <span>Facebook</span>
+                  </div>
+                  <span class="social-status" data-i18n="contact.socialFacebook">URL not provided</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact Form (Front-End Validated, Honest Behavior) -->
+          <div class="contact-form-wrap reveal">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="contact-name" data-i18n="contact.formName">Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    autocomplete="name"
+                    required
+                    data-i18n-placeholder="contact.formNamePh"
+                    placeholder="Your full name"
+                  />
+                  <span class="field-error" id="error-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" data-i18n="contact.formEmail">Email</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                    data-i18n-placeholder="contact.formEmailPh"
+                    placeholder="name@company.com"
+                  />
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" data-i18n="contact.formSubject">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  required
+                  data-i18n-placeholder="contact.formSubjectPh"
+                  placeholder="Opportunity, project inquiry, or collaboration"
+                />
+                <span class="field-error" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" data-i18n="contact.formMessage">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  required
+                  data-i18n-placeholder="contact.formMessagePh"
+                  placeholder="Write your message here..."
+                ></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary" id="submit-btn">
+                  <span data-i18n="contact.formSubmit">Prepare Message</span>
+                </button>
+                <p class="form-honest-note" data-i18n="contact.formNote">
+                  Front-end only: validates your input locally and prepares an email draft — no backend server is configured to send automatically.
+                </p>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong data-i18n="footer.name">Mohamed Samir Saeed</strong>
+        <span data-i18n="footer.role">Data Analyst · Cairo, Egypt</span>
+      </div>
+
+      <p class="footer-copy" data-i18n="footer.copy">
+        &copy; 2026 Mohamed Samir Saeed. All rights reserved.
+      </p>
+
+      <div class="footer-links">
+        <a href="mailto:mohamedsamirq163@gmail.com" class="footer-link" data-i18n="footer.email">Email</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span class="footer-pending" data-i18n="footer.socialPending">Social links pending URLs</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="#home" class="footer-top" data-i18n="footer.backToTop">
+          Back to Top &uarr;
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PROJECT DETAILS MODAL
+       ========================================================= -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-badge" class="project-badge"></span>
+          <h3 id="modal-title" class="modal-title"></h3>
+        </div>
+        <button type="button" id="modal-close" class="control-btn icon-btn" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <!-- Populated dynamically by js/script.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
