@@ -2282,3 +2282,14 @@ svg {
     transition: none;
   }
 }
+
+/* Active social link (GitHub profile) */
+.social-item a.social-status {
+  color: var(--accent-bright);
+  text-decoration: none;
+}
+
+.social-item a.social-status:hover,
+.social-item a.social-status:focus-visible {
+  text-decoration: underline;
+}
