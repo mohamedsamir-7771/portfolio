@@ -202,7 +202,7 @@
       exp: {
         eyebrow: '05 / BACKGROUND',
         title: 'Training & Academic Education',
-        subtitle: 'Verified practical training and academic progression in data analytics and computing.',
+        subtitle: 'Practical training and academic grounding in data analytics and computing.',
         ntiType: 'Practical Training',
         ntiStatus: 'Completed',
         ntiTitle: 'Data Analysis Training — NTI',
@@ -533,7 +533,7 @@
       exp: {
         eyebrow: '05 / الخلفية العلمية والتدريبية',
         title: 'التدريب العملي والتعليم الأكاديمي',
-        subtitle: 'المسار التدريبي والأكاديمي المعتمد في مجال تحليل البيانات وعلوم الحاسبات.',
+        subtitle: 'التدريب العملي والأساس الأكاديمي في مجال تحليل البيانات وعلوم الحاسبات.',
         ntiType: 'التدريب العملي',
         ntiStatus: 'مكتمل',
         ntiTitle: 'تدريب تحليل البيانات — NTI',
